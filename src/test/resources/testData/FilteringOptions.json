@@ -1,0 +1,6 @@
+{
+  "AscendingPrice": "Price (low to high)",
+  "DescendingPrice": "Price (high to low)",
+  "AscendingName": "Name (A to Z)",
+  "DescendingName": "Name (Z to A)"
+}

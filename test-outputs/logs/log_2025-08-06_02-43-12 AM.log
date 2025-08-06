@@ -1,0 +1,280 @@
+[INFO] 06-08-2025 02:43:12 [TestNG-tests-1] [endtoendscenarios.PositiveScenarios.Setup(PositiveScenarios.java:35)] - edge browser is opened
+[INFO] 06-08-2025 02:43:34 [TestNG-tests-1] [endtoendscenarios.PositiveScenarios.Setup(PositiveScenarios.java:37)] - Page is redirected to the URL
+[INFO] 06-08-2025 02:43:34 [TestNG-tests-1] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case Setup passed
+[INFO] 06-08-2025 02:43:34 [TestNG-tests-1] [listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:11)] - Test case firstPositiveScenario Started
+[INFO] 06-08-2025 02:43:35 [TestNG-tests-1] [pages.ProductsPage.addAllProductsToCart(ProductsPage.java:37)] - Number of all products is 6
+[INFO] 06-08-2025 02:43:36 [TestNG-tests-1] [pages.ProductsPage.getNumberOfProductsOnCart(ProductsPage.java:58)] - Number of products on Cart: 6
+[INFO] 06-08-2025 02:43:36 [TestNG-tests-1] [pages.ProductsPage.getNumberOfselectedProducts(ProductsPage.java:69)] - Number of Selected Products is 6
+[INFO] 06-08-2025 02:43:36 [TestNG-tests-1] [pages.CartPage.removeRandomProducts(CartPage.java:85)] - Removing product at index (1-based): 6
+[INFO] 06-08-2025 02:43:36 [TestNG-tests-1] [pages.CartPage.removeRandomProducts(CartPage.java:85)] - Removing product at index (1-based): 2
+[INFO] 06-08-2025 02:43:37 [TestNG-tests-1] [pages.ProductsPage.getTotalPriceOfSelectedProducts(ProductsPage.java:146)] - Total Price of Selected Products: 103.96
+[INFO] 06-08-2025 02:43:37 [TestNG-tests-1] [pages.ProductsPage.getNumberOfProductsOnCart(ProductsPage.java:58)] - Number of products on Cart: 4
+[INFO] 06-08-2025 02:43:37 [TestNG-tests-1] [pages.ProductsPage.getNumberOfselectedProducts(ProductsPage.java:69)] - Number of Selected Products is 4
+[INFO] 06-08-2025 02:43:37 [TestNG-tests-1] [pages.CartPage.getTotalPriceOfCart(CartPage.java:55)] - Total Price in Cart: 103.96
+[INFO] 06-08-2025 02:43:38 [TestNG-tests-1] [pages.OverViewPage.getTotalPriceOfProducts(OverViewPage.java:61)] - Total Price = $103.96
+[INFO] 06-08-2025 02:43:38 [TestNG-tests-1] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:41)] - Sub Total Price: 103.96
+[INFO] 06-08-2025 02:43:38 [TestNG-tests-1] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:42)] - Tax: 8.32
+[INFO] 06-08-2025 02:43:38 [TestNG-tests-1] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:43)] - Calculated Total Price: 112.28
+[INFO] 06-08-2025 02:43:38 [TestNG-tests-1] [pages.OverViewPage.getTotal(OverViewPage.java:36)] - Actual Total Price: 112.28
+[INFO] 06-08-2025 02:43:39 [TestNG-tests-1] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case firstPositiveScenario passed
+[INFO] 06-08-2025 02:43:39 [TestNG-tests-1] [listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:16)] - Test case firstPositiveScenario Passed
+[INFO] 06-08-2025 02:43:39 [TestNG-tests-2] [endtoendscenarios.PositiveScenarios.Setup(PositiveScenarios.java:35)] - chrome browser is opened
+[INFO] 06-08-2025 02:43:40 [TestNG-tests-1] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case quit passed
+[INFO] 06-08-2025 02:43:42 [TestNG-tests-1] [endtoendscenarios.PositiveScenarios.Setup(PositiveScenarios.java:35)] - edge browser is opened
+[INFO] 06-08-2025 02:43:42 [TestNG-tests-2] [endtoendscenarios.PositiveScenarios.Setup(PositiveScenarios.java:37)] - Page is redirected to the URL
+[INFO] 06-08-2025 02:43:42 [TestNG-tests-2] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case Setup passed
+[INFO] 06-08-2025 02:43:42 [TestNG-tests-2] [listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:11)] - Test case firstPositiveScenario Started
+[INFO] 06-08-2025 02:43:43 [TestNG-tests-2] [pages.ProductsPage.addAllProductsToCart(ProductsPage.java:37)] - Number of all products is 6
+[INFO] 06-08-2025 02:43:44 [TestNG-tests-2] [pages.ProductsPage.getNumberOfProductsOnCart(ProductsPage.java:58)] - Number of products on Cart: 6
+[INFO] 06-08-2025 02:43:44 [TestNG-tests-2] [pages.ProductsPage.getNumberOfselectedProducts(ProductsPage.java:69)] - Number of Selected Products is 6
+[INFO] 06-08-2025 02:43:44 [TestNG-tests-2] [pages.CartPage.removeRandomProducts(CartPage.java:85)] - Removing product at index (1-based): 4
+[INFO] 06-08-2025 02:43:44 [TestNG-tests-2] [pages.CartPage.removeRandomProducts(CartPage.java:85)] - Removing product at index (1-based): 1
+[INFO] 06-08-2025 02:43:44 [TestNG-tests-2] [pages.ProductsPage.getTotalPriceOfSelectedProducts(ProductsPage.java:146)] - Total Price of Selected Products: 49.96
+[INFO] 06-08-2025 02:43:45 [TestNG-tests-2] [pages.ProductsPage.getNumberOfProductsOnCart(ProductsPage.java:58)] - Number of products on Cart: 4
+[INFO] 06-08-2025 02:43:45 [TestNG-tests-2] [pages.ProductsPage.getNumberOfselectedProducts(ProductsPage.java:69)] - Number of Selected Products is 4
+[INFO] 06-08-2025 02:43:45 [TestNG-tests-2] [pages.CartPage.getTotalPriceOfCart(CartPage.java:55)] - Total Price in Cart: 49.96
+[INFO] 06-08-2025 02:43:46 [TestNG-tests-2] [pages.OverViewPage.getTotalPriceOfProducts(OverViewPage.java:61)] - Total Price = $49.96
+[INFO] 06-08-2025 02:43:46 [TestNG-tests-2] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:41)] - Sub Total Price: 49.96
+[INFO] 06-08-2025 02:43:46 [TestNG-tests-2] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:42)] - Tax: 4.0
+[INFO] 06-08-2025 02:43:46 [TestNG-tests-2] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:43)] - Calculated Total Price: 53.96
+[INFO] 06-08-2025 02:43:46 [TestNG-tests-2] [pages.OverViewPage.getTotal(OverViewPage.java:36)] - Actual Total Price: 53.96
+[INFO] 06-08-2025 02:43:46 [TestNG-tests-2] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case firstPositiveScenario passed
+[INFO] 06-08-2025 02:43:46 [TestNG-tests-2] [listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:16)] - Test case firstPositiveScenario Passed
+[INFO] 06-08-2025 02:43:47 [TestNG-tests-2] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case quit passed
+[INFO] 06-08-2025 02:43:48 [TestNG-tests-2] [endtoendscenarios.PositiveScenarios.Setup(PositiveScenarios.java:35)] - chrome browser is opened
+[INFO] 06-08-2025 02:43:48 [TestNG-tests-1] [endtoendscenarios.PositiveScenarios.Setup(PositiveScenarios.java:37)] - Page is redirected to the URL
+[INFO] 06-08-2025 02:43:48 [TestNG-tests-1] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case Setup passed
+[INFO] 06-08-2025 02:43:48 [TestNG-tests-1] [listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:11)] - Test case forthPositiveScenario Started
+[INFO] 06-08-2025 02:43:49 [TestNG-tests-1] [pages.ProductsPage.assertCorrectDescendingNameFilter(ProductsPage.java:257)] - currentName is: Test.allTheThings() T-Shirt (Red)
+[INFO] 06-08-2025 02:43:49 [TestNG-tests-1] [pages.ProductsPage.assertCorrectDescendingNameFilter(ProductsPage.java:258)] - nextName is: Sauce Labs Onesie
+[INFO] 06-08-2025 02:43:49 [TestNG-tests-1] [pages.ProductsPage.assertCorrectDescendingNameFilter(ProductsPage.java:257)] - currentName is: Sauce Labs Onesie
+[INFO] 06-08-2025 02:43:49 [TestNG-tests-1] [pages.ProductsPage.assertCorrectDescendingNameFilter(ProductsPage.java:258)] - nextName is: Sauce Labs Fleece Jacket
+[INFO] 06-08-2025 02:43:49 [TestNG-tests-1] [pages.ProductsPage.assertCorrectDescendingNameFilter(ProductsPage.java:257)] - currentName is: Sauce Labs Fleece Jacket
+[INFO] 06-08-2025 02:43:49 [TestNG-tests-1] [pages.ProductsPage.assertCorrectDescendingNameFilter(ProductsPage.java:258)] - nextName is: Sauce Labs Bolt T-Shirt
+[INFO] 06-08-2025 02:43:50 [TestNG-tests-1] [pages.ProductsPage.assertCorrectDescendingNameFilter(ProductsPage.java:257)] - currentName is: Sauce Labs Bolt T-Shirt
+[INFO] 06-08-2025 02:43:50 [TestNG-tests-1] [pages.ProductsPage.assertCorrectDescendingNameFilter(ProductsPage.java:258)] - nextName is: Sauce Labs Bike Light
+[INFO] 06-08-2025 02:43:50 [TestNG-tests-1] [pages.ProductsPage.assertCorrectDescendingNameFilter(ProductsPage.java:257)] - currentName is: Sauce Labs Bike Light
+[INFO] 06-08-2025 02:43:50 [TestNG-tests-1] [pages.ProductsPage.assertCorrectDescendingNameFilter(ProductsPage.java:258)] - nextName is: Sauce Labs Backpack
+[INFO] 06-08-2025 02:43:50 [TestNG-tests-1] [pages.ProductsPage.addRandomProducts(ProductsPage.java:98)] - randomNumber 1
+[INFO] 06-08-2025 02:43:50 [TestNG-tests-1] [pages.ProductsPage.addRandomProducts(ProductsPage.java:98)] - randomNumber 2
+[INFO] 06-08-2025 02:43:50 [TestNG-tests-1] [pages.ProductsPage.addRandomProducts(ProductsPage.java:98)] - randomNumber 4
+[INFO] 06-08-2025 02:43:50 [TestNG-tests-1] [pages.ProductsPage.getTotalPriceOfSelectedProducts(ProductsPage.java:146)] - Total Price of Selected Products: 39.97
+[INFO] 06-08-2025 02:43:50 [TestNG-tests-1] [pages.ProductsPage.getNumberOfProductsOnCart(ProductsPage.java:58)] - Number of products on Cart: 3
+[INFO] 06-08-2025 02:43:50 [TestNG-tests-1] [pages.ProductsPage.getNumberOfselectedProducts(ProductsPage.java:69)] - Number of Selected Products is 3
+[INFO] 06-08-2025 02:43:51 [TestNG-tests-1] [pages.CartPage.getTotalPriceOfCart(CartPage.java:55)] - Total Price in Cart: 39.97
+[INFO] 06-08-2025 02:43:51 [TestNG-tests-1] [pages.ProductsPage.addRandomProducts(ProductsPage.java:98)] - randomNumber 2
+[INFO] 06-08-2025 02:43:52 [TestNG-tests-1] [pages.ProductsPage.addRandomProducts(ProductsPage.java:98)] - randomNumber 3
+[INFO] 06-08-2025 02:43:52 [TestNG-tests-1] [pages.ProductsPage.getTotalPriceOfSelectedProducts(ProductsPage.java:146)] - Total Price of Selected Products: 99.95
+[INFO] 06-08-2025 02:43:52 [TestNG-tests-1] [pages.ProductsPage.getNumberOfProductsOnCart(ProductsPage.java:58)] - Number of products on Cart: 5
+[INFO] 06-08-2025 02:43:52 [TestNG-tests-1] [pages.ProductsPage.getNumberOfselectedProducts(ProductsPage.java:69)] - Number of Selected Products is 5
+[INFO] 06-08-2025 02:43:52 [TestNG-tests-1] [pages.CartPage.getTotalPriceOfCart(CartPage.java:55)] - Total Price in Cart: 99.95
+[INFO] 06-08-2025 02:43:52 [TestNG-tests-2] [endtoendscenarios.PositiveScenarios.Setup(PositiveScenarios.java:37)] - Page is redirected to the URL
+[INFO] 06-08-2025 02:43:52 [TestNG-tests-2] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case Setup passed
+[INFO] 06-08-2025 02:43:52 [TestNG-tests-2] [listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:11)] - Test case forthPositiveScenario Started
+[INFO] 06-08-2025 02:43:53 [TestNG-tests-1] [pages.OverViewPage.getTotalPriceOfProducts(OverViewPage.java:61)] - Total Price = $99.95
+[INFO] 06-08-2025 02:43:53 [TestNG-tests-1] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:41)] - Sub Total Price: 99.95
+[INFO] 06-08-2025 02:43:53 [TestNG-tests-2] [pages.ProductsPage.assertCorrectDescendingNameFilter(ProductsPage.java:257)] - currentName is: Test.allTheThings() T-Shirt (Red)
+[INFO] 06-08-2025 02:43:53 [TestNG-tests-2] [pages.ProductsPage.assertCorrectDescendingNameFilter(ProductsPage.java:258)] - nextName is: Sauce Labs Onesie
+[INFO] 06-08-2025 02:43:53 [TestNG-tests-1] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:42)] - Tax: 8.0
+[INFO] 06-08-2025 02:43:54 [TestNG-tests-2] [pages.ProductsPage.assertCorrectDescendingNameFilter(ProductsPage.java:257)] - currentName is: Sauce Labs Onesie
+[INFO] 06-08-2025 02:43:54 [TestNG-tests-2] [pages.ProductsPage.assertCorrectDescendingNameFilter(ProductsPage.java:258)] - nextName is: Sauce Labs Fleece Jacket
+[INFO] 06-08-2025 02:43:54 [TestNG-tests-1] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:43)] - Calculated Total Price: 107.95
+[INFO] 06-08-2025 02:43:54 [TestNG-tests-2] [pages.ProductsPage.assertCorrectDescendingNameFilter(ProductsPage.java:257)] - currentName is: Sauce Labs Fleece Jacket
+[INFO] 06-08-2025 02:43:54 [TestNG-tests-2] [pages.ProductsPage.assertCorrectDescendingNameFilter(ProductsPage.java:258)] - nextName is: Sauce Labs Bolt T-Shirt
+[INFO] 06-08-2025 02:43:54 [TestNG-tests-1] [pages.OverViewPage.getTotal(OverViewPage.java:36)] - Actual Total Price: 107.95
+[INFO] 06-08-2025 02:43:54 [TestNG-tests-2] [pages.ProductsPage.assertCorrectDescendingNameFilter(ProductsPage.java:257)] - currentName is: Sauce Labs Bolt T-Shirt
+[INFO] 06-08-2025 02:43:54 [TestNG-tests-2] [pages.ProductsPage.assertCorrectDescendingNameFilter(ProductsPage.java:258)] - nextName is: Sauce Labs Bike Light
+[INFO] 06-08-2025 02:43:54 [TestNG-tests-2] [pages.ProductsPage.assertCorrectDescendingNameFilter(ProductsPage.java:257)] - currentName is: Sauce Labs Bike Light
+[INFO] 06-08-2025 02:43:54 [TestNG-tests-2] [pages.ProductsPage.assertCorrectDescendingNameFilter(ProductsPage.java:258)] - nextName is: Sauce Labs Backpack
+[INFO] 06-08-2025 02:43:54 [TestNG-tests-2] [pages.ProductsPage.addRandomProducts(ProductsPage.java:98)] - randomNumber 3
+[INFO] 06-08-2025 02:43:54 [TestNG-tests-1] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case forthPositiveScenario passed
+[INFO] 06-08-2025 02:43:54 [TestNG-tests-1] [listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:16)] - Test case forthPositiveScenario Passed
+[INFO] 06-08-2025 02:43:54 [TestNG-tests-2] [pages.ProductsPage.addRandomProducts(ProductsPage.java:98)] - randomNumber 4
+[INFO] 06-08-2025 02:43:54 [TestNG-tests-2] [pages.ProductsPage.addRandomProducts(ProductsPage.java:98)] - randomNumber 5
+[INFO] 06-08-2025 02:43:54 [TestNG-tests-2] [pages.ProductsPage.getTotalPriceOfSelectedProducts(ProductsPage.java:146)] - Total Price of Selected Products: 75.97
+[INFO] 06-08-2025 02:43:54 [TestNG-tests-1] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case quit passed
+[INFO] 06-08-2025 02:43:54 [TestNG-tests-2] [pages.ProductsPage.getNumberOfProductsOnCart(ProductsPage.java:58)] - Number of products on Cart: 3
+[INFO] 06-08-2025 02:43:54 [TestNG-tests-2] [pages.ProductsPage.getNumberOfselectedProducts(ProductsPage.java:69)] - Number of Selected Products is 3
+[INFO] 06-08-2025 02:43:55 [TestNG-tests-2] [pages.CartPage.getTotalPriceOfCart(CartPage.java:55)] - Total Price in Cart: 75.97
+[INFO] 06-08-2025 02:43:56 [TestNG-tests-1] [endtoendscenarios.PositiveScenarios.Setup(PositiveScenarios.java:35)] - edge browser is opened
+[INFO] 06-08-2025 02:43:57 [TestNG-tests-2] [pages.ProductsPage.addRandomProducts(ProductsPage.java:98)] - randomNumber 2
+[INFO] 06-08-2025 02:43:57 [TestNG-tests-2] [pages.ProductsPage.addRandomProducts(ProductsPage.java:98)] - randomNumber 3
+[INFO] 06-08-2025 02:43:57 [TestNG-tests-2] [pages.ProductsPage.getTotalPriceOfSelectedProducts(ProductsPage.java:146)] - Total Price of Selected Products: 99.95
+[INFO] 06-08-2025 02:43:57 [TestNG-tests-2] [pages.ProductsPage.getNumberOfProductsOnCart(ProductsPage.java:58)] - Number of products on Cart: 5
+[INFO] 06-08-2025 02:43:57 [TestNG-tests-2] [pages.ProductsPage.getNumberOfselectedProducts(ProductsPage.java:69)] - Number of Selected Products is 5
+[INFO] 06-08-2025 02:43:58 [TestNG-tests-2] [pages.CartPage.getTotalPriceOfCart(CartPage.java:55)] - Total Price in Cart: 99.95
+[INFO] 06-08-2025 02:43:58 [TestNG-tests-2] [pages.OverViewPage.getTotalPriceOfProducts(OverViewPage.java:61)] - Total Price = $99.95
+[INFO] 06-08-2025 02:43:58 [TestNG-tests-2] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:41)] - Sub Total Price: 99.95
+[INFO] 06-08-2025 02:43:59 [TestNG-tests-2] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:42)] - Tax: 8.0
+[INFO] 06-08-2025 02:43:59 [TestNG-tests-2] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:43)] - Calculated Total Price: 107.95
+[INFO] 06-08-2025 02:43:59 [TestNG-tests-2] [pages.OverViewPage.getTotal(OverViewPage.java:36)] - Actual Total Price: 107.95
+[INFO] 06-08-2025 02:43:59 [TestNG-tests-2] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case forthPositiveScenario passed
+[INFO] 06-08-2025 02:43:59 [TestNG-tests-2] [listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:16)] - Test case forthPositiveScenario Passed
+[INFO] 06-08-2025 02:43:59 [TestNG-tests-2] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case quit passed
+[INFO] 06-08-2025 02:44:01 [TestNG-tests-2] [endtoendscenarios.PositiveScenarios.Setup(PositiveScenarios.java:35)] - chrome browser is opened
+[INFO] 06-08-2025 02:44:07 [TestNG-tests-1] [endtoendscenarios.PositiveScenarios.Setup(PositiveScenarios.java:37)] - Page is redirected to the URL
+[INFO] 06-08-2025 02:44:07 [TestNG-tests-1] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case Setup passed
+[INFO] 06-08-2025 02:44:07 [TestNG-tests-1] [listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:11)] - Test case secondPositiveScenario Started
+[INFO] 06-08-2025 02:44:07 [TestNG-tests-1] [pages.ProductsPage.assertCorrectAscendingPriceFilter(ProductsPage.java:184)] - currentPrice is: 7.99
+[INFO] 06-08-2025 02:44:07 [TestNG-tests-1] [pages.ProductsPage.assertCorrectAscendingPriceFilter(ProductsPage.java:185)] - nextPrice is: 9.99
+[INFO] 06-08-2025 02:44:08 [TestNG-tests-1] [pages.ProductsPage.assertCorrectAscendingPriceFilter(ProductsPage.java:184)] - currentPrice is: 9.99
+[INFO] 06-08-2025 02:44:08 [TestNG-tests-1] [pages.ProductsPage.assertCorrectAscendingPriceFilter(ProductsPage.java:185)] - nextPrice is: 15.99
+[INFO] 06-08-2025 02:44:08 [TestNG-tests-1] [pages.ProductsPage.assertCorrectAscendingPriceFilter(ProductsPage.java:184)] - currentPrice is: 15.99
+[INFO] 06-08-2025 02:44:08 [TestNG-tests-1] [pages.ProductsPage.assertCorrectAscendingPriceFilter(ProductsPage.java:185)] - nextPrice is: 15.99
+[INFO] 06-08-2025 02:44:08 [TestNG-tests-1] [pages.ProductsPage.assertCorrectAscendingPriceFilter(ProductsPage.java:184)] - currentPrice is: 15.99
+[INFO] 06-08-2025 02:44:08 [TestNG-tests-1] [pages.ProductsPage.assertCorrectAscendingPriceFilter(ProductsPage.java:185)] - nextPrice is: 29.99
+[INFO] 06-08-2025 02:44:08 [TestNG-tests-1] [pages.ProductsPage.assertCorrectAscendingPriceFilter(ProductsPage.java:184)] - currentPrice is: 29.99
+[INFO] 06-08-2025 02:44:08 [TestNG-tests-1] [pages.ProductsPage.assertCorrectAscendingPriceFilter(ProductsPage.java:185)] - nextPrice is: 49.99
+[INFO] 06-08-2025 02:44:08 [TestNG-tests-1] [pages.ProductsPage.addRandomProducts(ProductsPage.java:98)] - randomNumber 1
+[INFO] 06-08-2025 02:44:08 [TestNG-tests-1] [pages.ProductsPage.addRandomProducts(ProductsPage.java:98)] - randomNumber 4
+[INFO] 06-08-2025 02:44:08 [TestNG-tests-1] [pages.ProductsPage.addRandomProducts(ProductsPage.java:98)] - randomNumber 5
+[INFO] 06-08-2025 02:44:08 [TestNG-tests-1] [pages.ProductsPage.addRandomProducts(ProductsPage.java:98)] - randomNumber 6
+[INFO] 06-08-2025 02:44:08 [TestNG-tests-1] [pages.ProductsPage.getTotalPriceOfSelectedProducts(ProductsPage.java:146)] - Total Price of Selected Products: 103.96
+[INFO] 06-08-2025 02:44:08 [TestNG-tests-1] [pages.ProductsPage.getNumberOfProductsOnCart(ProductsPage.java:58)] - Number of products on Cart: 4
+[INFO] 06-08-2025 02:44:08 [TestNG-tests-1] [pages.ProductsPage.getNumberOfselectedProducts(ProductsPage.java:69)] - Number of Selected Products is 4
+[INFO] 06-08-2025 02:44:09 [TestNG-tests-1] [pages.CartPage.getTotalPriceOfCart(CartPage.java:55)] - Total Price in Cart: 103.96
+[INFO] 06-08-2025 02:44:09 [TestNG-tests-1] [pages.OverViewPage.getTotalPriceOfProducts(OverViewPage.java:61)] - Total Price = $103.96
+[INFO] 06-08-2025 02:44:10 [TestNG-tests-1] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:41)] - Sub Total Price: 103.96
+[INFO] 06-08-2025 02:44:10 [TestNG-tests-1] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:42)] - Tax: 8.32
+[INFO] 06-08-2025 02:44:10 [TestNG-tests-1] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:43)] - Calculated Total Price: 112.28
+[INFO] 06-08-2025 02:44:10 [TestNG-tests-1] [pages.OverViewPage.getTotal(OverViewPage.java:36)] - Actual Total Price: 112.28
+[INFO] 06-08-2025 02:44:10 [TestNG-tests-1] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case secondPositiveScenario passed
+[INFO] 06-08-2025 02:44:10 [TestNG-tests-1] [listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:16)] - Test case secondPositiveScenario Passed
+[INFO] 06-08-2025 02:44:11 [TestNG-tests-2] [endtoendscenarios.PositiveScenarios.Setup(PositiveScenarios.java:37)] - Page is redirected to the URL
+[INFO] 06-08-2025 02:44:11 [TestNG-tests-2] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case Setup passed
+[INFO] 06-08-2025 02:44:11 [TestNG-tests-2] [listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:11)] - Test case secondPositiveScenario Started
+[INFO] 06-08-2025 02:44:11 [TestNG-tests-1] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case quit passed
+[INFO] 06-08-2025 02:44:12 [TestNG-tests-2] [pages.ProductsPage.assertCorrectAscendingPriceFilter(ProductsPage.java:184)] - currentPrice is: 7.99
+[INFO] 06-08-2025 02:44:12 [TestNG-tests-2] [pages.ProductsPage.assertCorrectAscendingPriceFilter(ProductsPage.java:185)] - nextPrice is: 9.99
+[INFO] 06-08-2025 02:44:12 [TestNG-tests-2] [pages.ProductsPage.assertCorrectAscendingPriceFilter(ProductsPage.java:184)] - currentPrice is: 9.99
+[INFO] 06-08-2025 02:44:12 [TestNG-tests-2] [pages.ProductsPage.assertCorrectAscendingPriceFilter(ProductsPage.java:185)] - nextPrice is: 15.99
+[INFO] 06-08-2025 02:44:13 [TestNG-tests-2] [pages.ProductsPage.assertCorrectAscendingPriceFilter(ProductsPage.java:184)] - currentPrice is: 15.99
+[INFO] 06-08-2025 02:44:13 [TestNG-tests-2] [pages.ProductsPage.assertCorrectAscendingPriceFilter(ProductsPage.java:185)] - nextPrice is: 15.99
+[INFO] 06-08-2025 02:44:13 [TestNG-tests-1] [endtoendscenarios.PositiveScenarios.Setup(PositiveScenarios.java:35)] - edge browser is opened
+[INFO] 06-08-2025 02:44:13 [TestNG-tests-2] [pages.ProductsPage.assertCorrectAscendingPriceFilter(ProductsPage.java:184)] - currentPrice is: 15.99
+[INFO] 06-08-2025 02:44:13 [TestNG-tests-2] [pages.ProductsPage.assertCorrectAscendingPriceFilter(ProductsPage.java:185)] - nextPrice is: 29.99
+[INFO] 06-08-2025 02:44:13 [TestNG-tests-2] [pages.ProductsPage.assertCorrectAscendingPriceFilter(ProductsPage.java:184)] - currentPrice is: 29.99
+[INFO] 06-08-2025 02:44:13 [TestNG-tests-2] [pages.ProductsPage.assertCorrectAscendingPriceFilter(ProductsPage.java:185)] - nextPrice is: 49.99
+[INFO] 06-08-2025 02:44:13 [TestNG-tests-2] [pages.ProductsPage.addRandomProducts(ProductsPage.java:98)] - randomNumber 1
+[INFO] 06-08-2025 02:44:13 [TestNG-tests-2] [pages.ProductsPage.addRandomProducts(ProductsPage.java:98)] - randomNumber 2
+[INFO] 06-08-2025 02:44:13 [TestNG-tests-2] [pages.ProductsPage.addRandomProducts(ProductsPage.java:98)] - randomNumber 3
+[INFO] 06-08-2025 02:44:14 [TestNG-tests-2] [pages.ProductsPage.addRandomProducts(ProductsPage.java:98)] - randomNumber 5
+[INFO] 06-08-2025 02:44:14 [TestNG-tests-2] [pages.ProductsPage.getTotalPriceOfSelectedProducts(ProductsPage.java:146)] - Total Price of Selected Products: 63.96
+[INFO] 06-08-2025 02:44:14 [TestNG-tests-2] [pages.ProductsPage.getNumberOfProductsOnCart(ProductsPage.java:58)] - Number of products on Cart: 4
+[INFO] 06-08-2025 02:44:14 [TestNG-tests-2] [pages.ProductsPage.getNumberOfselectedProducts(ProductsPage.java:69)] - Number of Selected Products is 4
+[INFO] 06-08-2025 02:44:14 [TestNG-tests-2] [pages.CartPage.getTotalPriceOfCart(CartPage.java:55)] - Total Price in Cart: 63.96
+[INFO] 06-08-2025 02:44:15 [TestNG-tests-2] [pages.OverViewPage.getTotalPriceOfProducts(OverViewPage.java:61)] - Total Price = $63.96
+[INFO] 06-08-2025 02:44:15 [TestNG-tests-2] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:41)] - Sub Total Price: 63.96
+[INFO] 06-08-2025 02:44:15 [TestNG-tests-2] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:42)] - Tax: 5.12
+[INFO] 06-08-2025 02:44:15 [TestNG-tests-2] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:43)] - Calculated Total Price: 69.08
+[INFO] 06-08-2025 02:44:15 [TestNG-tests-2] [pages.OverViewPage.getTotal(OverViewPage.java:36)] - Actual Total Price: 69.08
+[INFO] 06-08-2025 02:44:16 [TestNG-tests-2] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case secondPositiveScenario passed
+[INFO] 06-08-2025 02:44:16 [TestNG-tests-2] [listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:16)] - Test case secondPositiveScenario Passed
+[INFO] 06-08-2025 02:44:16 [TestNG-tests-2] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case quit passed
+[INFO] 06-08-2025 02:44:17 [TestNG-tests-2] [endtoendscenarios.PositiveScenarios.Setup(PositiveScenarios.java:35)] - chrome browser is opened
+[INFO] 06-08-2025 02:44:22 [TestNG-tests-2] [endtoendscenarios.PositiveScenarios.Setup(PositiveScenarios.java:37)] - Page is redirected to the URL
+[INFO] 06-08-2025 02:44:22 [TestNG-tests-2] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case Setup passed
+[INFO] 06-08-2025 02:44:22 [TestNG-tests-2] [listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:11)] - Test case thirdPositiveScenario Started
+[INFO] 06-08-2025 02:44:22 [TestNG-tests-2] [pages.ProductsPage.assertCorrectDescendingPriceFilter(ProductsPage.java:208)] - currentPrice is: 49.99
+[INFO] 06-08-2025 02:44:22 [TestNG-tests-2] [pages.ProductsPage.assertCorrectDescendingPriceFilter(ProductsPage.java:209)] - nextPrice is: 29.99
+[INFO] 06-08-2025 02:44:23 [TestNG-tests-2] [pages.ProductsPage.assertCorrectDescendingPriceFilter(ProductsPage.java:208)] - currentPrice is: 29.99
+[INFO] 06-08-2025 02:44:23 [TestNG-tests-2] [pages.ProductsPage.assertCorrectDescendingPriceFilter(ProductsPage.java:209)] - nextPrice is: 15.99
+[INFO] 06-08-2025 02:44:23 [TestNG-tests-2] [pages.ProductsPage.assertCorrectDescendingPriceFilter(ProductsPage.java:208)] - currentPrice is: 15.99
+[INFO] 06-08-2025 02:44:23 [TestNG-tests-2] [pages.ProductsPage.assertCorrectDescendingPriceFilter(ProductsPage.java:209)] - nextPrice is: 15.99
+[INFO] 06-08-2025 02:44:23 [TestNG-tests-2] [pages.ProductsPage.assertCorrectDescendingPriceFilter(ProductsPage.java:208)] - currentPrice is: 15.99
+[INFO] 06-08-2025 02:44:23 [TestNG-tests-2] [pages.ProductsPage.assertCorrectDescendingPriceFilter(ProductsPage.java:209)] - nextPrice is: 9.99
+[INFO] 06-08-2025 02:44:23 [TestNG-tests-2] [pages.ProductsPage.assertCorrectDescendingPriceFilter(ProductsPage.java:208)] - currentPrice is: 9.99
+[INFO] 06-08-2025 02:44:23 [TestNG-tests-2] [pages.ProductsPage.assertCorrectDescendingPriceFilter(ProductsPage.java:209)] - nextPrice is: 7.99
+[INFO] 06-08-2025 02:44:23 [TestNG-tests-2] [pages.ProductsPage.addRandomProducts(ProductsPage.java:98)] - randomNumber 2
+[INFO] 06-08-2025 02:44:23 [TestNG-tests-2] [pages.ProductsPage.addRandomProducts(ProductsPage.java:98)] - randomNumber 4
+[INFO] 06-08-2025 02:44:23 [TestNG-tests-2] [pages.ProductsPage.getTotalPriceOfSelectedProducts(ProductsPage.java:146)] - Total Price of Selected Products: 45.98
+[INFO] 06-08-2025 02:44:23 [TestNG-tests-2] [pages.ProductsPage.getNumberOfProductsOnCart(ProductsPage.java:58)] - Number of products on Cart: 2
+[INFO] 06-08-2025 02:44:23 [TestNG-tests-2] [pages.ProductsPage.getNumberOfselectedProducts(ProductsPage.java:69)] - Number of Selected Products is 2
+[INFO] 06-08-2025 02:44:23 [TestNG-tests-2] [pages.CartPage.getTotalPriceOfCart(CartPage.java:55)] - Total Price in Cart: 45.98
+[INFO] 06-08-2025 02:44:24 [TestNG-tests-2] [pages.ProductsPage.addRandomProducts(ProductsPage.java:98)] - randomNumber 2
+[INFO] 06-08-2025 02:44:24 [TestNG-tests-2] [pages.ProductsPage.addRandomProducts(ProductsPage.java:98)] - randomNumber 4
+[INFO] 06-08-2025 02:44:24 [TestNG-tests-2] [pages.ProductsPage.getTotalPriceOfSelectedProducts(ProductsPage.java:146)] - Total Price of Selected Products: 69.96
+[INFO] 06-08-2025 02:44:24 [TestNG-tests-2] [pages.ProductsPage.getNumberOfProductsOnCart(ProductsPage.java:58)] - Number of products on Cart: 4
+[INFO] 06-08-2025 02:44:24 [TestNG-tests-2] [pages.ProductsPage.getNumberOfselectedProducts(ProductsPage.java:69)] - Number of Selected Products is 4
+[INFO] 06-08-2025 02:44:24 [TestNG-tests-2] [pages.CartPage.getTotalPriceOfCart(CartPage.java:55)] - Total Price in Cart: 69.96
+[INFO] 06-08-2025 02:44:25 [TestNG-tests-2] [pages.OverViewPage.getTotalPriceOfProducts(OverViewPage.java:61)] - Total Price = $69.96
+[INFO] 06-08-2025 02:44:25 [TestNG-tests-2] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:41)] - Sub Total Price: 69.96
+[INFO] 06-08-2025 02:44:25 [TestNG-tests-2] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:42)] - Tax: 5.6
+[INFO] 06-08-2025 02:44:26 [TestNG-tests-2] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:43)] - Calculated Total Price: 75.56
+[INFO] 06-08-2025 02:44:26 [TestNG-tests-2] [pages.OverViewPage.getTotal(OverViewPage.java:36)] - Actual Total Price: 75.56
+[INFO] 06-08-2025 02:44:26 [TestNG-tests-2] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case thirdPositiveScenario passed
+[INFO] 06-08-2025 02:44:26 [TestNG-tests-2] [listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:16)] - Test case thirdPositiveScenario Passed
+[INFO] 06-08-2025 02:44:26 [TestNG-tests-2] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case quit passed
+[INFO] 06-08-2025 02:44:27 [TestNG-tests-2] [endtoendscenarios.NegativeScenarios.Setup(NegativeScenarios.java:42)] - chrome browser is opened
+[INFO] 06-08-2025 02:44:31 [TestNG-tests-2] [endtoendscenarios.NegativeScenarios.Setup(NegativeScenarios.java:44)] - Page is redirected to the URL
+[INFO] 06-08-2025 02:44:31 [TestNG-tests-2] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case Setup passed
+[INFO] 06-08-2025 02:44:31 [TestNG-tests-2] [listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:11)] - Test case firstNegativeScenario Started
+[INFO] 06-08-2025 02:44:37 [TestNG-tests-1] [endtoendscenarios.PositiveScenarios.Setup(PositiveScenarios.java:37)] - Page is redirected to the URL
+[INFO] 06-08-2025 02:44:37 [TestNG-tests-1] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case Setup passed
+[INFO] 06-08-2025 02:44:37 [TestNG-tests-1] [listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:11)] - Test case thirdPositiveScenario Started
+[INFO] 06-08-2025 02:44:47 [TestNG-tests-1] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:24)] - Test Case thirdPositiveScenario failed
+[INFO] 06-08-2025 02:44:48 [TestNG-tests-1] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case quit passed
+[INFO] 06-08-2025 02:44:49 [TestNG-tests-2] [pages.ProductsPage.addAllProductsToCart(ProductsPage.java:37)] - Number of all products is 6
+[INFO] 06-08-2025 02:44:50 [TestNG-tests-1] [endtoendscenarios.NegativeScenarios.Setup(NegativeScenarios.java:42)] - edge browser is opened
+[INFO] 06-08-2025 02:44:51 [TestNG-tests-2] [pages.ProductsPage.getTotalPriceOfSelectedProducts(ProductsPage.java:146)] - Total Price of Selected Products: 129.94
+[INFO] 06-08-2025 02:44:51 [TestNG-tests-2] [pages.ProductsPage.getNumberOfProductsOnCart(ProductsPage.java:58)] - Number of products on Cart: 6
+[INFO] 06-08-2025 02:44:51 [TestNG-tests-2] [pages.ProductsPage.getNumberOfselectedProducts(ProductsPage.java:69)] - Number of Selected Products is 6
+[INFO] 06-08-2025 02:44:51 [TestNG-tests-2] [pages.CartPage.getTotalPriceOfCart(CartPage.java:55)] - Total Price in Cart: 129.94
+[INFO] 06-08-2025 02:44:52 [TestNG-tests-2] [pages.OverViewPage.getTotalPriceOfProducts(OverViewPage.java:61)] - Total Price = $129.94
+[INFO] 06-08-2025 02:44:52 [TestNG-tests-2] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:41)] - Sub Total Price: 129.94
+[INFO] 06-08-2025 02:44:52 [TestNG-tests-2] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:42)] - Tax: 10.4
+[INFO] 06-08-2025 02:44:52 [TestNG-tests-2] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:43)] - Calculated Total Price: 140.34
+[INFO] 06-08-2025 02:44:52 [TestNG-tests-2] [pages.OverViewPage.getTotal(OverViewPage.java:36)] - Actual Total Price: 140.34
+[INFO] 06-08-2025 02:44:52 [TestNG-tests-2] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case firstNegativeScenario passed
+[INFO] 06-08-2025 02:44:52 [TestNG-tests-2] [listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:16)] - Test case firstNegativeScenario Passed
+[INFO] 06-08-2025 02:44:53 [TestNG-tests-2] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case quit passed
+[INFO] 06-08-2025 02:44:54 [TestNG-tests-2] [endtoendscenarios.NegativeScenarios.Setup(NegativeScenarios.java:42)] - chrome browser is opened
+[INFO] 06-08-2025 02:45:00 [TestNG-tests-1] [endtoendscenarios.NegativeScenarios.Setup(NegativeScenarios.java:44)] - Page is redirected to the URL
+[INFO] 06-08-2025 02:45:00 [TestNG-tests-1] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case Setup passed
+[INFO] 06-08-2025 02:45:00 [TestNG-tests-1] [listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:11)] - Test case firstNegativeScenario Started
+[INFO] 06-08-2025 02:45:03 [TestNG-tests-2] [endtoendscenarios.NegativeScenarios.Setup(NegativeScenarios.java:44)] - Page is redirected to the URL
+[INFO] 06-08-2025 02:45:03 [TestNG-tests-2] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case Setup passed
+[INFO] 06-08-2025 02:45:03 [TestNG-tests-2] [listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:11)] - Test case secondNegativeScenario Started
+[INFO] 06-08-2025 02:45:04 [TestNG-tests-2] [pages.ProductsPage.addAllProductsToCart(ProductsPage.java:37)] - Number of all products is 6
+[INFO] 06-08-2025 02:45:05 [TestNG-tests-2] [pages.ProductsPage.getTotalPriceOfSelectedProducts(ProductsPage.java:146)] - Total Price of Selected Products: 129.94
+[INFO] 06-08-2025 02:45:05 [TestNG-tests-2] [pages.ProductsPage.getNumberOfProductsOnCart(ProductsPage.java:58)] - Number of products on Cart: 6
+[INFO] 06-08-2025 02:45:05 [TestNG-tests-2] [pages.ProductsPage.getNumberOfselectedProducts(ProductsPage.java:69)] - Number of Selected Products is 6
+[INFO] 06-08-2025 02:45:05 [TestNG-tests-2] [pages.CartPage.getTotalPriceOfCart(CartPage.java:55)] - Total Price in Cart: 129.94
+[INFO] 06-08-2025 02:45:17 [TestNG-tests-1] [pages.ProductsPage.addAllProductsToCart(ProductsPage.java:37)] - Number of all products is 6
+[INFO] 06-08-2025 02:45:18 [TestNG-tests-1] [pages.ProductsPage.getTotalPriceOfSelectedProducts(ProductsPage.java:146)] - Total Price of Selected Products: 129.94
+[INFO] 06-08-2025 02:45:18 [TestNG-tests-1] [pages.ProductsPage.getNumberOfProductsOnCart(ProductsPage.java:58)] - Number of products on Cart: 6
+[INFO] 06-08-2025 02:45:18 [TestNG-tests-1] [pages.ProductsPage.getNumberOfselectedProducts(ProductsPage.java:69)] - Number of Selected Products is 6
+[INFO] 06-08-2025 02:45:19 [TestNG-tests-1] [pages.CartPage.getTotalPriceOfCart(CartPage.java:55)] - Total Price in Cart: 129.94
+[INFO] 06-08-2025 02:45:20 [TestNG-tests-1] [pages.OverViewPage.getTotalPriceOfProducts(OverViewPage.java:61)] - Total Price = $129.94
+[INFO] 06-08-2025 02:45:20 [TestNG-tests-1] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:41)] - Sub Total Price: 129.94
+[INFO] 06-08-2025 02:45:20 [TestNG-tests-1] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:42)] - Tax: 10.4
+[INFO] 06-08-2025 02:45:20 [TestNG-tests-1] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:43)] - Calculated Total Price: 140.34
+[INFO] 06-08-2025 02:45:20 [TestNG-tests-1] [pages.OverViewPage.getTotal(OverViewPage.java:36)] - Actual Total Price: 140.34
+[INFO] 06-08-2025 02:45:20 [TestNG-tests-1] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case firstNegativeScenario passed
+[INFO] 06-08-2025 02:45:20 [TestNG-tests-1] [listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:16)] - Test case firstNegativeScenario Passed
+[INFO] 06-08-2025 02:45:20 [TestNG-tests-1] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case quit passed
+[INFO] 06-08-2025 02:45:22 [TestNG-tests-1] [endtoendscenarios.NegativeScenarios.Setup(NegativeScenarios.java:42)] - edge browser is opened
+[INFO] 06-08-2025 02:45:23 [TestNG-tests-2] [pages.OverViewPage.getTotalPriceOfProducts(OverViewPage.java:61)] - Total Price = $129.94
+[INFO] 06-08-2025 02:45:23 [TestNG-tests-2] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:41)] - Sub Total Price: 129.94
+[INFO] 06-08-2025 02:45:23 [TestNG-tests-2] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:42)] - Tax: 10.4
+[INFO] 06-08-2025 02:45:23 [TestNG-tests-2] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:43)] - Calculated Total Price: 140.34
+[INFO] 06-08-2025 02:45:23 [TestNG-tests-2] [pages.OverViewPage.getTotal(OverViewPage.java:36)] - Actual Total Price: 140.34
+[INFO] 06-08-2025 02:45:23 [TestNG-tests-2] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case secondNegativeScenario passed
+[INFO] 06-08-2025 02:45:23 [TestNG-tests-2] [listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:16)] - Test case secondNegativeScenario Passed
+[INFO] 06-08-2025 02:45:24 [TestNG-tests-2] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case quit passed
+[INFO] 06-08-2025 02:45:28 [TestNG-tests-1] [endtoendscenarios.NegativeScenarios.Setup(NegativeScenarios.java:44)] - Page is redirected to the URL
+[INFO] 06-08-2025 02:45:28 [TestNG-tests-1] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case Setup passed
+[INFO] 06-08-2025 02:45:28 [TestNG-tests-1] [listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:11)] - Test case secondNegativeScenario Started
+[INFO] 06-08-2025 02:45:29 [TestNG-tests-1] [pages.ProductsPage.addAllProductsToCart(ProductsPage.java:37)] - Number of all products is 6
+[INFO] 06-08-2025 02:45:30 [TestNG-tests-1] [pages.ProductsPage.getTotalPriceOfSelectedProducts(ProductsPage.java:146)] - Total Price of Selected Products: 129.94
+[INFO] 06-08-2025 02:45:30 [TestNG-tests-1] [pages.ProductsPage.getNumberOfProductsOnCart(ProductsPage.java:58)] - Number of products on Cart: 6
+[INFO] 06-08-2025 02:45:30 [TestNG-tests-1] [pages.ProductsPage.getNumberOfselectedProducts(ProductsPage.java:69)] - Number of Selected Products is 6
+[INFO] 06-08-2025 02:45:30 [TestNG-tests-1] [pages.CartPage.getTotalPriceOfCart(CartPage.java:55)] - Total Price in Cart: 129.94
+[INFO] 06-08-2025 02:45:47 [TestNG-tests-1] [pages.OverViewPage.getTotalPriceOfProducts(OverViewPage.java:61)] - Total Price = $129.94
+[INFO] 06-08-2025 02:45:47 [TestNG-tests-1] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:41)] - Sub Total Price: 129.94
+[INFO] 06-08-2025 02:45:48 [TestNG-tests-1] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:42)] - Tax: 10.4
+[INFO] 06-08-2025 02:45:48 [TestNG-tests-1] [pages.OverViewPage.calculateTotalPrice(OverViewPage.java:43)] - Calculated Total Price: 140.34
+[INFO] 06-08-2025 02:45:48 [TestNG-tests-1] [pages.OverViewPage.getTotal(OverViewPage.java:36)] - Actual Total Price: 140.34
+[INFO] 06-08-2025 02:45:48 [TestNG-tests-1] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case secondNegativeScenario passed
+[INFO] 06-08-2025 02:45:48 [TestNG-tests-1] [listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:16)] - Test case secondNegativeScenario Passed
+[INFO] 06-08-2025 02:45:48 [TestNG-tests-1] [listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case quit passed
